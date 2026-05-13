@@ -5,11 +5,13 @@ body {
 
 /* Hero szekció */
 .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('___');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/golden_circle.jpg');
     background-size: cover;
     background-position: center;
     padding: 100px 0;
     margin-bottom: 30px;
+    color: white;
+    text-align: center ;
 }
 
 .hero h2 {
@@ -25,12 +27,18 @@ h2 {
     color: #2c3e50;
     margin-bottom: 30px;
     padding-bottom: 10px;
+    border-bottom: #3498db;
+    border-width: 1px;
 }
 
 /* Kártya stílusok */
 .card {
     transition: transform 0.3s;
     margin-bottom: 20px;
+}
+
+.card :hover{
+    width: 110%;
 }
 
 .card-img-top {
@@ -41,10 +49,16 @@ h2 {
 /* Táblázat stílusok */
 .table {
     margin: 20px 0;
+    box-shadow: #333;
 }
 
 /* Források stílusok */
 #forrasok a {
     color: #776e6e;
     font-style: italic;
+}
+
+#forrasok a :hover{
+    color: #3498db;
+    border-bottom: none;
 }
